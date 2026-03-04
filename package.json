@@ -9,15 +9,26 @@
   "scripts": {
     "build": "tsc",
     "dev": "ts-node src/index.ts",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Arohi-jd/aro_cli.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "cli",
+    "github",
+    "weather",
+    "crypto",
+    "news",
+    "npm-trends",
+    "quote",
+    "system-info",
+    "command-line-tool"
+  ],
+  "author": "Arohi Jadhav",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/Arohi-jd/aro_cli/issues"
   },
